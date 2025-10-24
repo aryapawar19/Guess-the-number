@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Guess The Number 🎯</h1>
+
+    <div class="controls">
+      <label for="difficulty">Difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy (1-20, 10 tries)</option>
+        <option value="medium" selected>Medium (1-50, 7 tries)</option>
+        <option value="hard">Hard (1-100, 5 tries)</option>
+      </select>
+      <button id="startBtn">Start / Restart</button>
+    </div>
+
+    <section class="game" aria-live="polite">
+      <p id="rangeText">Range: 1 - 50</p>
+      <p id="status">Click <strong>Start</strong> to begin!</p>
+
+      <div class="input-row">
+        <input id="guessInput" type="number" placeholder="Enter your guess" min="1" />
+        <button id="checkBtn">Check</button>
+      </div>
+
+      <p id="hint"></p>
+      <p id="attempts">Attempts left: -</p>
+      <p id="history">Previous guesses: <span id="historyList">None</span></p>
+    </section>
+
+    <footer>
+      <p>Made by Arya Pawar with ❤️ • Try to guess the number!</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
